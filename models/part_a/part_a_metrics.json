@@ -1,0 +1,20 @@
+{
+  "Linear Regression (sklearn)": {
+    "mae": 1575.48,
+    "rmse": 3327.65,
+    "r2": 0.8365,
+    "hyperparams": "degree=3 (357 features)"
+  },
+  "KNN Regressor": {
+    "mae": 1292.73,
+    "rmse": 3052.93,
+    "r2": 0.8624,
+    "hyperparams": "k=9, weights=distance"
+  },
+  "Linear Regression (From Scratch)": {
+    "mae": 1719.97,
+    "rmse": 3537.37,
+    "r2": 0.8152,
+    "hyperparams": "degree=2 (629 features, NumPy lstsq)"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "vocab_size": 100000,
+  "splits": {
+    "train": 34704,
+    "val": 7437,
+    "test": 7437
+  },
+  "models": {
+    "Logistic Regression": {
+      "best_C": 10.0,
+      "accuracy": 0.9195,
+      "macro_f1": 0.9195,
+      "confusion_matrix": [
+        [
+          3398,
+          307
+        ],
+        [
+          292,
+          3440
+        ]
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.9209,
+          "recall": 0.9171,
+          "f1": 0.919
+        },
+        "positive": {
+          "precision": 0.9181,
+          "recall": 0.9218,
+          "f1": 0.9199
+        }
+      },
+      "top_pos": [
+        {
+          "word": "great",
+          "coef": 12.831
+        },
+        {
+          "word": "excellent",
+          "coef": 12.003
+        },
+        {
+          "word": "7",
+          "coef": 11.957
+        },
+        {
+          "word": "perfect",
+          "coef": 10.552
+        },
+        {
+          "word": "7 10",
+          "coef": 10.022
+        },
+        {
+          "word": "amazing",
+          "coef": 9.729
+        },
+        {
+          "word": "wonderful",
+          "coef": 9.135
+        },
+        {
+          "word": "8",
+          "coef": 8.945
+        },
+        {
+          "word": "hilarious",
+          "coef": 8.687
+        },
+        {
+          "word": "today",
+          "coef": 8.049
+        },
+        {
+          "word": "brilliant",
+          "coef": 7.962
+        },
+        {
+          "word": "superb",
+          "coef": 7.906
+        },
+        {
+          "word": "enjoyable",
+          "coef": 7.779
+        },
+        {
+          "word": "fun",
+          "coef": 7.187
+        },
+        {
+          "word": "a must",
+          "coef": 7.102
+        }
+      ],
+      "top_neg": [
+        {
+          "word": "worst",
+          "coef": -15.609
+        },
+        {
+          "word": "awful",
+          "coef": -15.115
+        },
+        {
+          "word": "boring",
+          "coef": -12.739
+        },
+        {
+          "word": "bad",
+          "coef": -12.382
+        },
+        {
+          "word": "terrible",
+          "coef": -11.505
+        },
+        {
+          "word": "the worst",
+          "coef": -11.443
+        },
+        {
+          "word": "waste",
+          "coef": -11.009
+        },
+        {
+          "word": "poor",
+          "coef": -10.255
+        },
+        {
+          "word": "4 10",
+          "coef": -10.034
+        },
+        {
+          "word": "dull",
+          "coef": -10.024
+        },
+        {
+          "word": "poorly",
+          "coef": -9.77
+        },
+        {
+          "word": "disappointment",
+          "coef": -9.301
+        },
+        {
+          "word": "disappointing",
+          "coef": -9.299
+        },
+        {
+          "word": "horrible",
+          "coef": -8.991
+        },
+        {
+          "word": "worse",
+          "coef": -8.794
+        }
+      ]
+    },
+    "Linear SVM": {
+      "best_C": 1.0,
+      "accuracy": 0.9201,
+      "macro_f1": 0.9201,
+      "confusion_matrix": [
+        [
+          3409,
+          296
+        ],
+        [
+          298,
+          3434
+        ]
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.9196,
+          "recall": 0.9201,
+          "f1": 0.9199
+        },
+        "positive": {
+          "precision": 0.9206,
+          "recall": 0.9202,
+          "f1": 0.9204
+        }
+      },
+      "top_pos": [
+        {
+          "word": "great",
+          "coef": 3.556
+        },
+        {
+          "word": "excellent",
+          "coef": 3.482
+        },
+        {
+          "word": "7 10",
+          "coef": 3.424
+        },
+        {
+          "word": "7",
+          "coef": 3.363
+        },
+        {
+          "word": "perfect",
+          "coef": 3.026
+        },
+        {
+          "word": "amazing",
+          "coef": 2.618
+        },
+        {
+          "word": "wonderful",
+          "coef": 2.525
+        },
+        {
+          "word": "7 out",
+          "coef": 2.459
+        },
+        {
+          "word": "today",
+          "coef": 2.442
+        },
+        {
+          "word": "hilarious",
+          "coef": 2.333
+        },
+        {
+          "word": "8",
+          "coef": 2.317
+        },
+        {
+          "word": "brilliant",
+          "coef": 2.312
+        },
+        {
+          "word": "enjoyable",
+          "coef": 2.261
+        },
+        {
+          "word": "fun",
+          "coef": 2.199
+        },
+        {
+          "word": "8 10",
+          "coef": 2.146
+        }
+      ],
+      "top_neg": [
+        {
+          "word": "worst",
+          "coef": -4.545
+        },
+        {
+          "word": "awful",
+          "coef": -4.259
+        },
+        {
+          "word": "bad",
+          "coef": -3.789
+        },
+        {
+          "word": "boring",
+          "coef": -3.635
+        },
+        {
+          "word": "4 10",
+          "coef": -3.353
+        },
+        {
+          "word": "terrible",
+          "coef": -3.292
+        },
+        {
+          "word": "the worst",
+          "coef": -3.131
+        },
+        {
+          "word": "poor",
+          "coef": -3.021
+        },
+        {
+          "word": "waste",
+          "coef": -3.009
+        },
+        {
+          "word": "disappointing",
+          "coef": -2.929
+        },
+        {
+          "word": "disappointment",
+          "coef": -2.769
+        },
+        {
+          "word": "dull",
+          "coef": -2.739
+        },
+        {
+          "word": "poorly",
+          "coef": -2.643
+        },
+        {
+          "word": "worse",
+          "coef": -2.562
+        },
+        {
+          "word": "forgettable",
+          "coef": -2.534
+        }
+      ]
+    },
+    "Hard Voting Ensemble": {
+      "best_C": "LR(10.0)+SVM(1.0)",
+      "accuracy": 0.9203,
+      "macro_f1": 0.9203,
+      "confusion_matrix": [
+        [
+          3437,
+          268
+        ],
+        [
+          325,
+          3407
+        ]
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.9136,
+          "recall": 0.9277,
+          "f1": 0.9206
+        },
+        "positive": {
+          "precision": 0.9271,
+          "recall": 0.9129,
+          "f1": 0.9199
+        }
+      }
+    }
+  }
+}
